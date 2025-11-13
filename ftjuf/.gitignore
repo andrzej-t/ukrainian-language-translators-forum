@@ -1,0 +1,7 @@
+# === Node.js / JavaScript ===
+/node_modules/
+/dist/
+*.tsbuildinfo
+.eslintcache
+/build/
+coverage/

@@ -1,0 +1,9 @@
+@media (max-width: 767px) {
+    #hiddenslider {
+        display: none;
+    }
+
+    .photo-wrapper {
+        display: none;
+    }
+}

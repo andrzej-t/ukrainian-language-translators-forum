@@ -1,0 +1,85 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+        xmlns:pro="http://www.liquibase.org/xml/ns/pro"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd
+        http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd">
+
+    <changeSet id="3" author="admin">
+        <createTable tableName="user_tbl">
+            <column name="id" type="serial" startWith="4">
+                <constraints primaryKey="true" nullable="false" unique="true" />
+            </column>
+            <column name="nickname" type="varchar(45)">
+                <constraints nullable="false" unique="true" />
+            </column>
+            <column name="email" type="varchar(125)">
+                <constraints nullable="false" unique="true" />
+            </column>
+            <column name="password" type="varchar(64)">
+                <constraints nullable="false" />
+            </column>
+            <column name="is_enabled" type="tinyint(1)" />
+            <column name="is_non_locked" type="tinyint(1)" />
+        </createTable>
+        <insert tableName="user_tbl">
+            <column name="id" value="1"/>
+            <column name="nickname" value="admin"/>
+            <column name="email" value="ftju@test.com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="2"/>
+            <column name="nickname" value="Karolina"/>
+            <column name="email" value="karolina@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="3"/>
+            <column name="nickname" value="Michał"/>
+            <column name="email" value="michal@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="4"/>
+            <column name="nickname" value="Dominik"/>
+            <column name="email" value="dominik@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="5"/>
+            <column name="nickname" value="Natalia"/>
+            <column name="email" value="natalia@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="6"/>
+            <column name="nickname" value="Krystian"/>
+            <column name="email" value="krystian@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+        <insert tableName="user_tbl">
+            <column name="id" value="7"/>
+            <column name="nickname" value="Lesia"/>
+            <column name="email" value="lesia@com"/>
+            <column name="password" value="$2a$10$koAJwNoZL1/lvRHU4ZCJSeJTmaIpbANXdd1D/4Hmxlf1hQkK0qQSS"/>
+            <column name="is_enabled" value="1"/>
+            <column name="is_non_locked" value="1"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

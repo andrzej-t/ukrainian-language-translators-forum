@@ -1,0 +1,32 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+        xmlns:pro="http://www.liquibase.org/xml/ns/pro"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd
+        http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd">
+
+    <changeSet id="10" author="admin">
+        <createTable tableName="news_tbl">
+            <column name="id" type="serial" startWith="1">
+                <constraints primaryKey="true" nullable="false" unique="true" />
+            </column>
+            <column name="picture_path" type="varchar(200)"/>
+            <column name="content" type="varchar(2250)"/>
+            <column name="created_at" type="datetime">
+                <constraints nullable="false" />
+            </column>
+        </createTable>
+        <insert tableName="news_tbl">
+            <column name="picture_path" value="/images/KT23.jpg"/>
+            <column name="content">
+                <![CDATA[
+<p style="background-color: #f8f9fa; padding: 0% 1% 1% 1%"> Wielkimi krokami zbliża się <b>Konferencja Tłumaczy 2025</b>. Możliwość zgłaszania tematów oraz więcej informacji znajdziecie<a href="https://konferencja-tlumaczy.pl/dlaczego-warto-wziac-udzial-2" target="_blank"> tutaj</a>. Na pewno znajdzie się tu sporo miejsca dla ukrainistów. </p>
+]]>
+            </column>
+            <column name="created_at" value="2025-07-20"/>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

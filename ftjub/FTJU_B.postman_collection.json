@@ -1,0 +1,1020 @@
+{
+	"info": {
+		"_postman_id": "375df849-348a-4d03-88f6-75755331a433",
+		"name": "FTJU_B",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "15865319"
+	},
+	"item": [
+		{
+			"name": "USER",
+			"item": [
+				{
+					"name": "GET_ALL_USERS",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1LmNvbnRhY3RAZ21haWwuY29tIiwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXSwiaWF0IjoxNzA0NzAzMDU5LCJleHAiOjE3MDQ3MDY2NTl9.Dcsad9okeb7HNPyHBc_7--WTaPLx-ybWoe0eEq07jtoPqNlkWXFTssTHqocBFl4u8X6Vvwc-aOnGamdIt1Yosg",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_USER_BY_ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5NzcxMDI5NiwiZXhwIjoxNjk4MzE1MDk2fQ.-0sq8NHlFBxhp5RBQIcbL1uCatxr7xk_AmdGWqHhTzKDWZIxPVRC3EwdHcy49nJ2ap3c_qEFCHbBWd_8_bsh2A",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user/3",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CREATE_USER",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5NzcxMDI5NiwiZXhwIjoxNjk4MzE1MDk2fQ.-0sq8NHlFBxhp5RBQIcbL1uCatxr7xk_AmdGWqHhTzKDWZIxPVRC3EwdHcy49nJ2ap3c_qEFCHbBWd_8_bsh2A",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nickname\":\"user1\",\n    \"email\":\"user1@com\",\n    \"password\":\"Pass123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DELETE_USER_BY_ID",
+					"request": {
+						"method": "DELETE",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5NzcxMDI5NiwiZXhwIjoxNjk4MzE1MDk2fQ.-0sq8NHlFBxhp5RBQIcbL1uCatxr7xk_AmdGWqHhTzKDWZIxPVRC3EwdHcy49nJ2ap3c_qEFCHbBWd_8_bsh2A",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user/4",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UPDATE_USER",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5NzcxMDI5NiwiZXhwIjoxNjk4MzE1MDk2fQ.-0sq8NHlFBxhp5RBQIcbL1uCatxr7xk_AmdGWqHhTzKDWZIxPVRC3EwdHcy49nJ2ap3c_qEFCHbBWd_8_bsh2A",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"id\":2,\n    \"nickname\":\"user1\",\n    \"email\":\"user1@com\",\n    \"password\":\"Pass000\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LOGIN",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\":\"ftju@test.com\",\n    \"password\":\"Pass123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/auth/login",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"auth",
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "REGISTER",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMzE3MjY1NywiZXhwIjoxNzAzMTc2MjU3fQ.AqBL8QxWWEkMjpwptilbyckT1e4T7hrqxoFRSboBLNTQSWrstOP8o3mBFJNqiPh5BvIqwTd6oZ8CjxQd2l_2LA",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"nickname\":\"test1\",\n    \"email\":\"test1@com\",\n    \"password\":\"Pass123\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/auth/register",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"auth",
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "LOGOUT",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTc1MzAwNzM3OCwiZXhwIjoxNzUzMDEwOTc4fQ.1UoG74cw79vsqRfJnzhfTKBQL9-Q7woM9DteV3JxGKJNFjcV0rA2GR9hFunMD6JjBjHbexrJbRuf3WxhJgG-_Q",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/auth/logout",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"auth",
+								"logout"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "CONFIRM_REGISTRATION_EMAIL",
+					"request": {
+						"auth": {
+							"type": "noauth"
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/user/confirm?token=7ff67c89-a7f2-400e-9559-963c2c1b409e&email=test1@com",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"user",
+								"confirm"
+							],
+							"query": [
+								{
+									"key": "token",
+									"value": "7ff67c89-a7f2-400e-9559-963c2c1b409e"
+								},
+								{
+									"key": "email",
+									"value": "test1@com"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "ABOUT",
+			"item": [
+				{
+					"name": "GET_ABOUT",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMTA5NDgxMiwiZXhwIjoxNzAxMDk4NDEyfQ.tvJ14xK-Aw92K5-w6H8r-E8K8t3-GnCP3VVEHi3ISMnsYwYhJrkDYuVeo1CoZnPPnyniIKt-ct2fLDp-VFENKQ",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/about?id=aboutSite",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"about"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "aboutSite"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SET_ABOUT",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1QHRlc3QuY29tIiwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXSwiaWF0IjoxNzUzMDEwMDg3LCJleHAiOjE3NTMwMTM2ODd9.bV_Sp471ktbGCiBmqM5nKqgEfl6nXN6gyhqAQ5Zj88pyoDubd-CyWsPoX_BHNpfM_Q3CDQ_fYIQvLxSnyUEBXg",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "Zaktualizowana treść",
+							"options": {
+								"raw": {
+									"language": "html"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:8080/api/v1/about/set?id=aboutSite",
+							"host": [
+								"localhost"
+							],
+							"port": "8080",
+							"path": [
+								"api",
+								"v1",
+								"about",
+								"set"
+							],
+							"query": [
+								{
+									"key": "id",
+									"value": "aboutSite"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "POST",
+			"item": [
+				{
+					"name": "CREATE_POST",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTc1MzAwNzM3OCwiZXhwIjoxNzUzMDEwOTc4fQ.1UoG74cw79vsqRfJnzhfTKBQL9-Q7woM9DteV3JxGKJNFjcV0rA2GR9hFunMD6JjBjHbexrJbRuf3WxhJgG-_Q",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"title\":\"Lorem ipsum dolor sit amet\",\n    \"content\":\"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/create",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"create"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "BLOCK_POST_BY_ID",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5OTYxNDcxMiwiZXhwIjoxNjk5NjE4MzEyfQ.94qRoOWPP9j6y1xLUPnWvHXpiVbxZYYXDUsOZgbKj-7W-SG2Bm5aEpeMkA-kCf5Fd2Dr0mHwAlN-Bzw_FZFGpw",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/block?postId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"block"
+							],
+							"query": [
+								{
+									"key": "postId",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UNBLOCK_POST_BY_ID",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5OTYxNDcxMiwiZXhwIjoxNjk5NjE4MzEyfQ.94qRoOWPP9j6y1xLUPnWvHXpiVbxZYYXDUsOZgbKj-7W-SG2Bm5aEpeMkA-kCf5Fd2Dr0mHwAlN-Bzw_FZFGpw",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/unblock?postId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"unblock"
+							],
+							"query": [
+								{
+									"key": "postId",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_POST",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMjI5NjYzOSwiZXhwIjoxNzAyMzAwMjM5fQ.tzThEUhpL60abiYKkYC3kQamDRlqelOYu0gh2HsCO4Xn9xIhZOWHSaecDwbJMO5EvSqwWUglqE7rjLmBdQiM1w",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/get?postId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"get"
+							],
+							"query": [
+								{
+									"key": "postId",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_ALL_POSTS",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMTg2OTU3MSwiZXhwIjoxNzAxODczMTcxfQ.Jf625Aw7sjMjOLgIYdMDJ57jxqcWHKyUJHl0-6xXu6KR-bvInCVdhhbxZzLSliKyLAY8GpBxUVowGLjzJhFHHQ",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"pageNo\":0,\n    \"pageSize\":4\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/getAll",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"getAll"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SEARCH_IN_POSTS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"pageNo\":0,\n    \"pageSize\":4\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/post/search?text=Lorem",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"post",
+								"search"
+							],
+							"query": [
+								{
+									"key": "text",
+									"value": "Lorem"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "COMMENT",
+			"item": [
+				{
+					"name": "ADD_COMMENT",
+					"protocolProfileBehavior": {
+						"disabledSystemHeaders": {}
+					},
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMzA4MDAyMCwiZXhwIjoxNzAzMDgzNjIwfQ.XRlX_BzUxK_LpTsaFbdKVys945A5GoVYpfYCYrA0X50ENajD5TOiuHK4nTW1EVaAUOurpUJUSAnXOwD-YGMrlg",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+							"options": {
+								"raw": {
+									"language": "html"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/add?postId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"add"
+							],
+							"query": [
+								{
+									"key": "postId",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "BLOCK_COMMENT",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1LmNvbnRhY3RAZ21haWwuY29tIiwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXSwiaWF0IjoxNzA3MzAxOTU0LCJleHAiOjE3MDczMDU1NTR9.rCYIyotWqzK9f_i8IPYCBFPURJM-x8P0AG_xlelN-5we8VBs1-QKOssxGxbFKJfPFu_MF-Jq-aIMfkpnvs9wKg",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/block?commentId=21",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"block"
+							],
+							"query": [
+								{
+									"key": "commentId",
+									"value": "21"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "UNBLOCK_COMMENT",
+					"request": {
+						"method": "PUT",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1LmNvbnRhY3RAZ21haWwuY29tIiwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXSwiaWF0IjoxNzA3MzAxOTU0LCJleHAiOjE3MDczMDU1NTR9.rCYIyotWqzK9f_i8IPYCBFPURJM-x8P0AG_xlelN-5we8VBs1-QKOssxGxbFKJfPFu_MF-Jq-aIMfkpnvs9wKg",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/unblock?commentId=21",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"unblock"
+							],
+							"query": [
+								{
+									"key": "commentId",
+									"value": "21"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_COMMENT_BY_ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5OTUyMDcxNSwiZXhwIjoxNjk5NTI0MzE1fQ.jKBeMH7gYWBZSni7YlL-kCwBT5a6PkIAtCMJvV40dJNjcwA7k7KOOFVKFcbdO00j3crRMdD9Ij-E5aqE0fxGMQ",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/get?commentId=1",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"get"
+							],
+							"query": [
+								{
+									"key": "commentId",
+									"value": "1"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_ALL_COMMENTS_BY_POST_ID",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTY5OTUyNDg3NCwiZXhwIjoxNjk5NTI4NDc0fQ.-ZvcUKyuNF9KtQZnU5aNOdZjnm161zbtmUY1JieM3h1_fVBJZtakDGXJ4NgGfa5BBMlwPj7gk9PM53FVv_EYig",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/getAllByPost?postId=2",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"getAllByPost"
+							],
+							"query": [
+								{
+									"key": "postId",
+									"value": "2"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "SEARCH_IN_COMMENTS",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"pageNo\":0,\n    \"pageSize\":4\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/comment/search?text=Lorem",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"comment",
+								"search"
+							],
+							"query": [
+								{
+									"key": "text",
+									"value": "Lorem"
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "NEWS",
+			"item": [
+				{
+					"name": "ADD_NEWS",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmdGp1LmNvbnRhY3RAZ21haWwuY29tIiwiYXV0aG9yaXRpZXMiOlsiQURNSU4iXSwiaWF0IjoxNzEyNTc0MDEwLCJleHAiOjE3MTI1Nzc2MTB9.OAsG6FHCFRGmj5z5tsmTCwLarTMw6-7qGgRM1mOYe4i6Kfs1yOAXs7xixIp8O5vCs_K2Am18nSM3zf_UWEXjMw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+							"options": {
+								"raw": {
+									"language": "html"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://ftju-b.net/api/v1/news/add?picturePath=https://s3-bucket-ftju-n-virginia-public.s3.amazonaws.com/knyzkowyj_arsenal.jpg",
+							"protocol": "https",
+							"host": [
+								"ftju-b",
+								"net"
+							],
+							"path": [
+								"api",
+								"v1",
+								"news",
+								"add"
+							],
+							"query": [
+								{
+									"key": "picturePath",
+									"value": "https://s3-bucket-ftju-n-virginia-public.s3.amazonaws.com/knyzkowyj_arsenal.jpg"
+								}
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET_ALL_NEWS",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "",
+								"value": "",
+								"type": "text",
+								"disabled": true
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"pageNo\":0,\n    \"pageSize\":2\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/news/all",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"news",
+								"all"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "IMAGE",
+			"item": [
+				{
+					"name": "ADD_IMAGE",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0X2FkbWluQGNvbSIsImF1dGhvcml0aWVzIjpbIkFETUlOIl0sImlhdCI6MTcwMjQ2MDM4OCwiZXhwIjoxNzAyNDYzOTg4fQ.GBv1R-ZRYT-BxDiQ7lE7ssOOJRxcPrMkffXr9rB4cfTlZZ_jpa9WwrRbTF25LDlGsnoSgwU-iz-KdqWQNJxBoA",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "image",
+									"type": "file",
+									"src": "/home/bighead/Desktop/img1.jpg"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/image/add?",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"image",
+								"add"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": null
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "STATISTICS",
+			"item": [
+				{
+					"name": "SHOW_STATISTICS",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/stat",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"stat"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "MAIL",
+			"item": [
+				{
+					"name": "SEND_MAIL_FROM_USER",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Authorization",
+								"value": "Bearer eyJhbGciOiJIUzUxMiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ0ZXN0QGNvbSIsImF1dGhvcml0aWVzIjpbIlVTRVIiXSwiaWF0IjoxNzAzNTc5MDQ0LCJleHAiOjE3MDM1ODI2NDR9.NHjo8eHsR8uGOxBQLJ8a2GKvC479Iehw5S7L__5jmC8pMM5S0YjzgikCki4yaOjMWsrEGrBcQsz-Io0KfCmjgw",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"name\":\"user4\",\n    \"email\":\"someuser4@gmail.com\",\n    \"content\":\"Some content4\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/mail/send",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"mail",
+								"send"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "RESTORE_PASS",
+			"item": [
+				{
+					"name": "RESTORE_PASS_LINK",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"email\":\"test1@com\",\n    \"password\":\"Pass444\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{baseUrl}}/api/v1/pass/email",
+							"host": [
+								"{{baseUrl}}"
+							],
+							"path": [
+								"api",
+								"v1",
+								"pass",
+								"email"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

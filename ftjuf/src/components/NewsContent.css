@@ -1,0 +1,43 @@
+.news-container2-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 1%;
+    width: 80%;
+    float: left;
+}
+
+.news-table {
+    background-color: #f8f9fa;
+}
+
+.news-table th {
+    background: #f8f9fa;
+}
+
+.news-table td {
+    background: #f8f9fa;
+}
+
+.news-table tr:hover {
+    background: #f8f9fa;
+}
+
+.news-table tr:hover td {
+    cursor: auto;
+    background: transparent;
+}
+
+.news-container1-content {
+    background-color: #f8f9fa;
+    height: 74%;
+    padding: 2% 2% 0 2%;
+    overflow: auto;
+}
+
+.pagination-container {
+    text-align: center;
+    padding: 1%;
+    background-color: #f8f9fa;
+}

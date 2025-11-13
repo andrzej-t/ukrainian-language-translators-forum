@@ -1,0 +1,13 @@
+.news {
+    background-color: #f8f9fa;
+}
+
+@media (max-width: 767px) {
+    #hiddenslider {
+        display: none;
+    }
+
+    table.news-table td:nth-child(1) {
+        display: none;
+    }
+}

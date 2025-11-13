@@ -1,0 +1,22 @@
+.prev-btn {
+    background-color: grey;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 12px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+
+.prev-btn:hover {
+    background-color: silver;
+}
+
+.prev-btn svg {
+    fill: white;
+    transition: transform 0.3s ease;
+}
+
+.prev-btn:hover svg {
+    transform: translateX(-2px);
+}

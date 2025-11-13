@@ -1,0 +1,9 @@
+.statistics-div {
+    background-color: #f8f9fa;
+    border: 1px solid #4e3f85;
+    float: right;
+    width: 20%;
+    height: 90%;
+    margin-top: 2%;
+    margin-bottom: 1%;
+}

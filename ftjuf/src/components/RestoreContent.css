@@ -1,0 +1,16 @@
+.restore-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    border: none;
+    margin: 5% auto 5% auto;
+    width: 60%;
+    padding: 5% 5% 2% 5%;
+    text-align: center;
+}
+
+.restore-container {
+    border: 1px solid #4e3f85;
+    padding: 5%;
+    border-radius: 5px;
+}

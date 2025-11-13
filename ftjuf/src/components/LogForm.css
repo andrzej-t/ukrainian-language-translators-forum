@@ -1,0 +1,24 @@
+.login {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 0 2% 0 2%;
+    background-color: #f8f9fa;
+    border: none;
+    margin: auto;
+    width: 50%;
+    height: 50%;
+    text-align: center;
+}
+
+.blue-link {
+    color: royalblue;
+    text-decoration: underline;
+}
+
+.form {
+    padding: 5% 5% 1% 5%;
+    background-color: #f8f9fa;
+    border: 1px solid #4e3f85;
+    border-radius: 5px;
+}

@@ -1,0 +1,40 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+        xmlns:pro="http://www.liquibase.org/xml/ns/pro"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd
+        http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd">
+
+    <changeSet id="1" author="admin">
+        <createTable tableName="about_tbl">
+            <column name="id" type="varchar(10)">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="content" type="varchar(2250)"/>
+        </createTable>
+        <insert tableName="about_tbl">
+            <column name="id" value="aboutSite"/>
+            <column name="content">
+                <![CDATA[
+                <p style="background-color: #f8f9fa;">Cześć, bardzo się cieszę, że mogę cię gościć na <b>FORUM TŁUMACZY JĘZYKA UKRAIŃSKIEGO</b>. Jeżeli w jakikolwiek sposób interesujesz się językiem ukraińskim lub kwestiami przekładu i translatoryki, to jesteś we właściwym miejscu. Zadaniem niniejszego serwisu intenetowego jest przede wszystkim stworzenie platformy dla wymiany wiedzy pomiędzy tłumaczami i miłośnikami języka ukraińskiego. Jak sama nazwa mówi, jest to forum, a więc można tu zadawać pytania dotyczące: kwestii warsztatu tłumacza, literatury ukraińskiej, historii języka ukraińskiego i wszystkiego, co jest z nim związane. <br/><br/>W zakładce <i>Aktualności</i> pojawiać się będą informacje o aktualnych wydarzeniach związanych z językiem i kulturą Ukrainy. Jeżeli posiadasz wiedzę o ciekawym wydarzeniu, to koniecznie podziel się nią pisząc post lub korzystając z formularza kontaktowego. <br/><br/><b>Forum Tłumaczy Języka Ukraińskiego</b> tworzę hobbystycznie jako projekt całkowicie niekomercyjny. Serwis aktualnie zawiera podstawowe funkcjonalności, jednak liczę na to, że z biegiem czasu znajdę przestrzeń na jego rozbudowę. Mam nadzieję, że ta aplikacja będzie pomocnym narzędziem w zgłębianiu naszej ukrainistycznej wiedzy i dzieleniu się wspólną pasją. Zapraszam serdecznie! </p>
+]]>
+            </column>
+        </insert>
+        <insert tableName="about_tbl">
+            <column name="id" value="aboutAuth"/>
+            <column name="content">
+                <![CDATA[
+                <p style="background-color: #f8f9fa;">
+
+<i>O mnie:</i><br/><br/>
+<b>Andrzej Tyrpa</b> - jestem miłośnikiem języka ukraińskiego i kultury ukraińskiej. W 2008 r. ukończyłem studia w Katedrze Ukrainistyki UJ,  gdzie później (2010-2013) miałem przyjemność pracować jako lektor języka ukraińskiego. Od kilku lat swoją pasję do języka ukraińskiego dzielę z zamiłowaniem do języka java, czego owocem jest niniejesze forum.
+
+</p>
+]]>
+            </column>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

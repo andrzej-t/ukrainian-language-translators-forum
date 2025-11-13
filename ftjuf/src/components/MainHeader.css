@@ -1,0 +1,11 @@
+.main-header {
+    height: 10%;
+    width: 100%;
+    color: white;
+    background-image: url(../assets/header.jpg);
+    text-align: center;
+    font-size: 1.4em;
+    font-weight: bold;
+    margin-top: 0;
+    padding: 1%;
+}

@@ -1,0 +1,87 @@
+.conversation {
+    background-color: #f8f9fa;
+}
+
+.conversation-header {
+    text-align: center;
+}
+
+.conversation-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 1%;
+    text-align: center;
+}
+
+#add-post-button {
+    background-color: #4e3f85;
+    border-color: #4e3f85;
+    margin: 10px 0 0 5px;
+}
+
+#add-post-button:hover {
+    background-color: blueviolet;
+    border-color: blueviolet;
+    margin: 10px 0 0 5px;
+}
+
+.forum-header {
+    text-align: center;
+}
+
+.conversation-table {
+    background-color: #f8f9fa;
+    width: 100%;
+    padding: 3% 1% 1% 1%;
+    text-align: left;
+}
+
+.conversation-table th {
+    background: grey;
+}
+
+.conversation-table td {
+    background: #f8f9fa;
+}
+
+.conversation-table tr:hover {
+    background: #f8f9fa;
+}
+
+.conversation-table tr:hover td {
+    cursor: auto;
+    background: transparent;
+}
+
+.conversation-table-comments {
+    background-color: #f8f9fa;
+    width: 100%;
+    padding: 1%;
+    text-align: left;
+}
+
+.conversation-table-comments th {
+    background: silver;
+}
+
+.conversation-table-comments td {
+    background: #f8f9fa;
+}
+
+.conversation-table-comments tr:hover td {
+    cursor: auto;
+    background: #f8f9fa;
+}
+
+.conversation-table-container {
+    width: 100%;
+    overflow: auto;
+}
+
+.container-conversation {
+    background-color: #f8f9fa;
+    height: 74%;
+    padding: 0 2% 0 2%;
+    overflow: auto;
+}

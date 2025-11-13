@@ -1,0 +1,23 @@
+.search-table-comments {
+    background-color: #f8f9fa;
+    padding: 1%;
+    text-align: left;
+}
+
+.search-table-comments th {
+    background: silver;
+}
+
+.search-table-comments td {
+    background: #f8f9fa;
+}
+
+.search-table-comments tr:hover td {
+    cursor: pointer;
+    background: #e4e4e4;
+}
+
+.page-counter {
+    text-align: right;
+    padding: 0 70px 0 0;
+}

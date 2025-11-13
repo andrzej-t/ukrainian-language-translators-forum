@@ -1,0 +1,41 @@
+.search-in-posts-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow: auto;
+}
+
+.posts-table {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow: auto;
+}
+
+.posts-table-container {
+    padding: 1%;
+}
+
+.page-counter {
+    text-align: right;
+    padding: 0 70px 0 0;
+}
+
+tr:hover {
+    background: silver;
+    text-align: left;
+}
+
+tr:hover td {
+    cursor: pointer;
+    background: transparent;
+}
+
+.table th {
+    background: grey;
+    color: white;
+}
+
+.table td {
+    background: #f8f9fa;
+}

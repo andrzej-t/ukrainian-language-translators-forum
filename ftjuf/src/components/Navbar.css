@@ -1,0 +1,25 @@
+.navbar {
+    background-color: whitesmoke !important;
+    padding: 1%;
+}
+
+.container-fluid {
+    background-color: whitesmoke;
+    padding: 0;
+}
+
+.toast {
+    background-color: #4e3f85 !important;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.toast .toast-header {
+    background-color: gray !important;
+}
+
+.me-auto {
+    text-align: center !important;
+}

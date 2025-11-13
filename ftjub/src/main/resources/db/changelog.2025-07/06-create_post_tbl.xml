@@ -1,0 +1,160 @@
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns:ext="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+        xmlns:pro="http://www.liquibase.org/xml/ns/pro"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd
+        http://www.liquibase.org/xml/ns/dbchangelog-ext http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-ext.xsd
+        http://www.liquibase.org/xml/ns/pro http://www.liquibase.org/xml/ns/pro/liquibase-pro-latest.xsd">
+
+    <changeSet id="6" author="admin">
+        <createTable tableName="post_tbl">
+            <column name="id" type="serial" startWith="1">
+                <constraints primaryKey="true" nullable="false" unique="true" />
+            </column>
+            <column name="is_blocked" type="tinyint(1)" />
+            <column name="number_of_comments" type="integer">
+                <constraints nullable="false" />
+            </column>
+            <column name="user_id" type="integer">
+                <constraints nullable="false" />
+            </column>
+            <column name="nickname" type="varchar(45)">
+                <constraints nullable="false" />
+            </column>
+            <column name="created_at" type="datetime">
+                <constraints nullable="false" />
+            </column>
+            <column name="content" type="varchar(1124)">
+                <constraints nullable="false" />
+            </column>
+        </createTable>
+        <insert tableName="post_tbl">
+            <column name="id" value="1"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="1"></column>
+            <column name="nickname" value="admin"></column>
+            <column name="created_at" value="2025-08-01T16:00"></column>
+            <column name="content" value="Cześć! Witam wszystkich serdecznie! Tutaj możecie dodawać swoje posty. Jeżeli chcecie kontynuować dany temat, to po prostu dodajcie komentarz do istniejącego posta."></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="2"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="2"></column>
+            <column name="nickname" value="Karolina"></column>
+            <column name="created_at" value="2025-08-02T14:07"></column>
+            <column name="content" value="Hejka! super, że stworzyłeś to forum. Mam nadzieję, że dołączą tu nasi znajomi z Ukrainistyki:)"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="3"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="3"></column>
+            <column name="nickname" value="Michał"></column>
+            <column name="created_at" value="2025-08-02T15:13"></column>
+            <column name="content" value="Witam, niedawno postanowiłem się nauczyć języka ukraińskiego. Jakie materiały możecie polecić dla zupełnie początkującego?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="4"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="4"></column>
+            <column name="nickname" value="Dominik"></column>
+            <column name="created_at" value="2025-08-02T19:22"></column>
+            <column name="content" value="Czy ktoś z was może podpowiedzieć jak w praktyce wygląda egzamin na tłumacza przysięgłego? Myślicie, że warto w to iść?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="5"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="2"></column>
+            <column name="nickname" value="Karolina"></column>
+            <column name="created_at" value="2025-08-03T09:17"></column>
+            <column name="content" value="Słyszałam, że Ukrainistyka w Krakowie organizuje Międzynarodowy Konkurs Ortograficzny. Ktoś wie kto może w nim brać udział?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="6"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="5"></column>
+            <column name="nickname" value="Natalia"></column>
+            <column name="created_at" value="2025-08-03T10:03"></column>
+            <column name="content" value="Poszukuję wszelkich słowników polsko-ukraińskich. Jeżeli macie jakieś na sprzedaż, to proszę dajcie znać. Dziękuję"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="7"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="3"></column>
+            <column name="nickname" value="Michał"></column>
+            <column name="created_at" value="2025-08-03T11:13"></column>
+            <column name="content" value="Czy jest może ktoś na tym forum, kto chciałby uczyć mnie języka ukraińskiego w zamian za naukę polskiego lub angielskiego?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="8"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="6"></column>
+            <column name="nickname" value="Krystian"></column>
+            <column name="created_at" value="2025-08-03T12:08"></column>
+            <column name="content" value="Poszukuję osób z Ukrainy do wypełnienia ankiety na temat kompetencji językowych w celach badawczych. Osoby zainteresowane proszę o kontakt na priv: badania-jezykowe@com"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="9"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="7"></column>
+            <column name="nickname" value="Lesia"></column>
+            <column name="created_at" value="2025-08-03T12:37"></column>
+            <column name="content" value="Możecie polecić dobrego tłumacza przysięgłego w Krakowie?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="10"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="1"></column>
+            <column name="nickname" value="admin"></column>
+            <column name="created_at" value="2025-08-03T13:40"></column>
+            <column name="content" value="Dziękuję wszystkim pierwszym Forumowiczom za to, że tu jesteście!!! Bez Was to miejsce nie będzie istniało. To świetnie, że pomagacie towrzyć nasze Forum:)"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="11"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="4"></column>
+            <column name="nickname" value="Dominik"></column>
+            <column name="created_at" value="2025-08-03T15:48"></column>
+            <column name="content" value="Podpowiecie, gdzie najlepiej szukać zleceń dla tłumacza polsko-ukraińskiego?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="12"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="4"></column>
+            <column name="nickname" value="Dominik"></column>
+            <column name="created_at" value="2025-08-05T11:13"></column>
+            <column name="content" value="Czy jest może tu jakiś native speaker ukraińskiego teraz?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="13"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="5"></column>
+            <column name="nickname" value="Natalia"></column>
+            <column name="created_at" value="2025-08-06T13:04"></column>
+            <column name="content" value="Czy ktoś zna dobry przekład Irwancia na polski?"></column>
+        </insert>
+        <insert tableName="post_tbl">
+            <column name="id" value="14"></column>
+            <column name="is_blocked" value="1"></column>
+            <column name="number_of_comments" value="0"></column>
+            <column name="user_id" value="5"></column>
+            <column name="nickname" value="Natalia"></column>
+            <column name="created_at" value="2025-08-06T13:05"></column>
+            <column name="content" value="Ewentualnie Prochaśki?"></column>
+        </insert>
+    </changeSet>
+</databaseChangeLog>

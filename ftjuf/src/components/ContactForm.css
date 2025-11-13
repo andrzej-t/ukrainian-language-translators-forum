@@ -1,0 +1,20 @@
+.form-contact {
+    padding: 5%;
+    border: 1px solid #4e3f85;
+    border-radius: 5px;
+}
+
+button.custom-submit-button {
+    margin-top: 5%;
+    background-color: grey;
+    color: #ffffff;
+}
+
+button.custom-submit-button:hover,
+button.custom-submit-button:active,
+button.custom-submit-button:focus {
+    margin-top: 5%;
+    border: 1px solid #4e3f85 !important;
+    background-color: silver !important;
+    color: #ffffff;
+}

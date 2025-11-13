@@ -1,0 +1,52 @@
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# === OS junk ===
+.DS_Store
+Thumbs.db
+
+# === Logs and temp files (general) ===
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.swn
+*.sublime-workspace
+
+# === Environment / Config ===
+.env
+.env.*
+application.yml
+application-*.properties
+application-*.yml
+*.secret
+*.key
+*.crt
+*.pem
+!src/main/resources/application-example.properties # Allow specific examples
+!src/main/resources/application-example.yml
+
+# === Docker (if relevant to the root of the project) ===
+*.pid
+*.seed
+docker-compose.override.yml # If not module specific
+
+# === Database (if any root-level DB files) ===
+*.mv.db
+*.h2.db
+*.sqlite
+*.sql
+*.dump
+
+# === Git ===
+*.orig
+*.rej
+*.patch
+*.diff
+
+# === Others ===
+.vscode/

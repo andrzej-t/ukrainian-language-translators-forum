@@ -1,0 +1,32 @@
+.about-content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 0 1% 1% 1%;
+    width: 80%;
+    float: left;
+}
+
+.home-container-content {
+    background-color: #f8f9fa;
+    height: 74%;
+    padding: 2% 2% 0 2%;
+    overflow: auto;
+}
+
+.photo-auth-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 5% 1% 1% 1%;
+}
+
+.photo-auth-container > .photo-wrapper {
+    flex: 0 0 auto;
+}
+
+.photo-auth-container > .about-auth {
+    flex: 1;
+    word-break: break-word;
+}
